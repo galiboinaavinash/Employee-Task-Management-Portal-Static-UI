@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow | Task Management</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="browser-header">
+      <div class="circles">
+        <span class="red"></span>
+        <span class="yellow"></span>
+        <span class="green"></span>
+      </div>
+
+      <h2>Visual Reference — Task Management Page</h2>
+      <p>16:9 Desktop</p>
+    </div>
+
+    <div class="container">
+      <aside class="sidebar light-sidebar">
+        <div class="logo-section">
+          <i class="bi bi-hexagon-fill logo-icon"></i>
+          <h2>TaskFlow</h2>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="dashboard.html">
+            <i class="bi bi-grid"></i>
+            Dashboard
+          </a>
+
+          <a href="employees.html">
+            <i class="bi bi-people"></i>
+            Employees
+          </a>
+
+          <a href="#">
+            <i class="bi bi-person-lines-fill"></i>
+            Clients
+          </a>
+
+          <a href="tasks.html" class="active">
+            <i class="bi bi-check2-square"></i>
+            Tasks
+          </a>
+
+          <a href="#">
+            <i class="bi bi-calendar"></i>
+            Calendar
+          </a>
+
+          <a href="#">
+            <i class="bi bi-file-earmark-bar-graph"></i>
+            Reports
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <a href="#">
+            <i class="bi bi-gear"></i>
+            Settings
+          </a>
+        </div>
+
+        <div class="sidebar-footer profile-footer">
+          <img src="https://i.pravatar.cc/80?img=12" alt="Admin" />
+          <div>
+            <strong>Alex Mercer</strong>
+            <small>Admin</small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <!-- Top Header -->
+        <header class="task-top-header">
+          <div class="breadcrumb">Workspace / <strong>Tasks</strong></div>
+
+          <div class="header-right">
+            <div class="search-box">
+              <i class="bi bi-search"></i>
+              <input type="search" placeholder="Search anything..." />
+            </div>
+
+            <div class="notification">
+              <i class="bi bi-bell"></i>
+            </div>
+
+            <div class="admin-profile">
+              <img src="https://i.pravatar.cc/80?img=12" alt="Admin" />
+            </div>
+          </div>
+        </header>
+
+        <section class="task-page-heading">
+          <h1>Task Management</h1>
+
+          <button type="button" class="primary-btn">
+            <i class="bi bi-plus-lg"></i>
+            Add Task
+          </button>
+        </section>
+
+        <!-- Task Filters -->
+        <section class="task-toolbar">
+          <div class="task-tabs">
+            <a href="#" class="selected-tab"> All Tasks <span>24</span> </a>
+
+            <a href="#"> To Do <span>8</span> </a>
+
+            <a href="#"> In Progress <span>6</span> </a>
+
+            <a href="#"> Completed <span>10</span> </a>
+          </div>
+
+          <div class="task-tools">
+            <div class="search-box">
+              <i class="bi bi-search"></i>
+              <input type="search" placeholder="Search tasks..." />
+            </div>
+
+            <button type="button" class="action-btn">
+              <i class="bi bi-funnel"></i>
+              Filter
+            </button>
+
+            <select aria-label="Sort tasks">
+              <option>Sort by: Due Date</option>
+              <option>Priority</option>
+              <option>Status</option>
+            </select>
+
+            <button type="button" class="action-btn icon-button">
+              <i class="bi bi-list-ul"></i>
+            </button>
+
+            <button type="button" class="action-btn icon-button">
+              <i class="bi bi-columns"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- Task Table -->
+        <section class="task-table-wrapper">
+          <div class="table-container">
+            <table class="management-table">
+              <thead>
+                <tr>
+                  <th>TASK</th>
+                  <th>ASSIGNEE</th>
+                  <th>PRIORITY</th>
+                  <th>DUE DATE</th>
+                  <th>STATUS</th>
+                  <th>ACTIONS</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="task-details">
+                      <strong>Prepare Q4 Client Proposal</strong>
+                      <small
+                        >Draft pricing breakdown and timeline for Acme
+                        Corp</small
+                      >
+                    </div>
+                  </td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=47" alt="" />
+                      <span>Sarah Jenkins</span>
+                    </div>
+                  </td>
+
+                  <td><span class="badge high">High</span></td>
+                  <td>Dec 20, 2026</td>
+                  <td><span class="badge progress">In Progress</span></td>
+                  <td><i class="bi bi-three-dots"></i></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="task-details">
+                      <strong>Update Onboarding Offer Letters</strong>
+                      <small
+                        >Review standardized HR templates for new engineering
+                        hires</small
+                      >
+                    </div>
+                  </td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=12" alt="" />
+                      <span>Marcus Chen</span>
+                    </div>
+                  </td>
+
+                  <td><span class="badge medium">Medium</span></td>
+                  <td>Dec 22, 2026</td>
+                  <td><span class="badge pending">To Do</span></td>
+                  <td><i class="bi bi-three-dots"></i></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="task-details">
+                      <strong>Finalize Design System Tokens</strong>
+                      <small
+                        >Align indigo and slate color variables across web
+                        components</small
+                      >
+                    </div>
+                  </td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=44" alt="" />
+                      <span>Elena Rostova</span>
+                    </div>
+                  </td>
+
+                  <td><span class="badge high">High</span></td>
+                  <td>Dec 19, 2026</td>
+                  <td><span class="badge completed">Completed</span></td>
+                  <td><i class="bi bi-three-dots"></i></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="task-details">
+                      <strong>Client Feedback Sync</strong>
+                      <small
+                        >Consolidate notes from Tuesday stakeholder call</small
+                      >
+                    </div>
+                  </td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=11" alt="" />
+                      <span>David Kim</span>
+                    </div>
+                  </td>
+
+                  <td><span class="badge low">Low</span></td>
+                  <td>Dec 24, 2026</td>
+                  <td><span class="badge pending">To Do</span></td>
+                  <td><i class="bi bi-three-dots"></i></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="task-details">
+                      <strong>Audit Database Backups</strong>
+                      <small
+                        >Verify automated nightly snapshot retention
+                        policy</small
+                      >
+                    </div>
+                  </td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=49" alt="" />
+                      <span>Priya Patel</span>
+                    </div>
+                  </td>
+
+                  <td><span class="badge medium">Medium</span></td>
+                  <td>Dec 23, 2026</td>
+                  <td><span class="badge progress">In Progress</span></td>
+                  <td><i class="bi bi-three-dots"></i></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="task-details">
+                      <strong>Quarterly Security Review</strong>
+                      <small
+                        >Review external penetration test findings and access
+                        controls</small
+                      >
+                    </div>
+                  </td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=13" alt="" />
+                      <span>James Wilson</span>
+                    </div>
+                  </td>
+
+                  <td><span class="badge high">High</span></td>
+                  <td>Dec 28, 2026</td>
+                  <td><span class="badge pending">To Do</span></td>
+                  <td><i class="bi bi-three-dots"></i></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pagination-section">
+            <p>Showing 1 to 6 of 24 tasks</p>
+
+            <div class="pagination">
+              <button type="button" disabled>Previous</button>
+              <button type="button" class="current-page">1</button>
+              <button type="button">2</button>
+              <button type="button">Next</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

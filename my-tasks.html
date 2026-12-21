@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduDash | My Tasks</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="browser-header">
+      <div class="circles">
+        <span class="red"></span>
+        <span class="yellow"></span>
+        <span class="green"></span>
+      </div>
+
+      <h2>Visual Reference — Employee My Tasks Page</h2>
+      <p>16:9 Desktop</p>
+    </div>
+
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar light-sidebar">
+        <div class="logo-section">
+          <i class="bi bi-intersect logo-icon"></i>
+          <h2>EduDash</h2>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="dashboard.html">
+            <i class="bi bi-house-door"></i>
+            Dashboard
+          </a>
+
+          <a href="my-tasks.html" class="active">
+            <i class="bi bi-check2-square"></i>
+            My Tasks
+          </a>
+
+          <a href="#">
+            <i class="bi bi-book"></i>
+            Courses
+          </a>
+
+          <a href="#">
+            <i class="bi bi-folder"></i>
+            Resources
+          </a>
+
+          <a href="#">
+            <i class="bi bi-calendar"></i>
+            Schedule
+          </a>
+
+          <a href="#">
+            <i class="bi bi-gear"></i>
+            Settings
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom"></div>
+
+        <div class="sidebar-footer profile-footer">
+          <img src="https://i.pravatar.cc/80?img=47" alt="Priya" />
+
+          <div>
+            <strong>Priya S.</strong>
+            <small>Software Engineer</small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <!-- Header -->
+        <header class="my-tasks-header">
+          <div class="my-search">
+            <i class="bi bi-search"></i>
+            <input
+              type="search"
+              placeholder="Search tasks, courses, resources..."
+            />
+          </div>
+
+          <div class="header-right">
+            <div class="notification">
+              <i class="bi bi-bell"></i>
+            </div>
+
+            <div class="admin-profile">
+              <img src="https://i.pravatar.cc/80?img=47" alt="Priya" />
+            </div>
+          </div>
+        </header>
+
+        <div class="my-tasks-content">
+          <!-- Welcome Banner -->
+          <section class="welcome-banner">
+            <h1>Welcome back, Priya!</h1>
+
+            <p>
+              Here are your assigned tasks and learning resources for today.
+            </p>
+
+            <span class="date-badge">
+              <i class="bi bi-calendar"></i>
+              Today: Dec 15, 2024
+            </span>
+          </section>
+
+          <!-- Tasks and Resources -->
+          <div class="content-grid">
+            <!-- Assigned Tasks -->
+            <section class="assigned-tasks">
+              <div class="section-heading">
+                <h2>Assigned Tasks</h2>
+                <span>3</span>
+              </div>
+
+              <div class="assigned-card">
+                <div class="assigned-card-top">
+                  <h3>Build Responsive Pricing Cards</h3>
+                  <span class="badge progress">In Progress</span>
+                </div>
+
+                <p>
+                  Implement a 3-tier pricing layout using CSS Grid and semantic
+                  HTML5.
+                </p>
+
+                <div class="task-meta">
+                  <span><i class="bi bi-calendar"></i> Due Dec 20</span>
+                  <span>Estimated: 4 hrs</span>
+                  <span>Priority: High</span>
+
+                  <img src="https://i.pravatar.cc/80?img=47" alt="" />
+                </div>
+              </div>
+
+              <div class="assigned-card">
+                <div class="assigned-card-top">
+                  <h3>Accessibility & ARIA Audit</h3>
+                  <span class="badge medium">Pending</span>
+                </div>
+
+                <p>
+                  Verify keyboard navigation focus states and color contrast
+                  ratios.
+                </p>
+
+                <div class="task-meta">
+                  <span><i class="bi bi-calendar"></i> Due Dec 22</span>
+                  <span>Estimated: 4 hrs</span>
+                  <span>Priority: High</span>
+
+                  <img src="https://i.pravatar.cc/80?img=47" alt="" />
+                </div>
+              </div>
+
+              <div class="assigned-card">
+                <div class="assigned-card-top">
+                  <h3>Design System Spacing Tokens</h3>
+                  <span class="badge completed">Completed</span>
+                </div>
+
+                <p>
+                  Configure 8px spacing scale and typography variables in CSS.
+                </p>
+
+                <div class="task-meta">
+                  <span><i class="bi bi-calendar"></i> Due Dec 17</span>
+                  <span>Estimated: 4 hrs</span>
+                  <span>Priority: Medium</span>
+
+                  <img src="https://i.pravatar.cc/80?img=47" alt="" />
+                </div>
+              </div>
+            </section>
+
+            <!-- Learning Resources -->
+            <section class="learning-resources">
+              <div class="section-heading">
+                <h2>Learning Resources</h2>
+              </div>
+
+              <div class="resource-card">
+                <div class="resource-icon html-icon">
+                  <i class="bi bi-filetype-html"></i>
+                </div>
+
+                <div>
+                  <h3>HTML5 Semantic Tags Guide</h3>
+                  <p>
+                    <span>Guide</span>
+                    15 min read
+                  </p>
+                </div>
+              </div>
+
+              <div class="resource-card">
+                <div class="resource-icon css-icon">
+                  <i class="bi bi-grid-3x3-gap"></i>
+                </div>
+
+                <div>
+                  <h3>CSS Flexbox & Grid Cheatsheet</h3>
+                  <p>
+                    <span>Reference</span>
+                    10 min read
+                  </p>
+                </div>
+              </div>
+
+              <div class="resource-card">
+                <div class="resource-icon typography-icon">
+                  <i class="bi bi-fonts"></i>
+                </div>
+
+                <div>
+                  <h3>UI Spacing & Typography Basics</h3>
+                  <p>
+                    <span>Video Tutorial</span>
+                    25 min
+                  </p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

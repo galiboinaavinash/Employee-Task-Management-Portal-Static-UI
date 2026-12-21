@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TalentSync | Employee Management</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="browser-header">
+      <div class="circles">
+        <span class="red"></span>
+        <span class="yellow"></span>
+        <span class="green"></span>
+      </div>
+
+      <h2>Visual Reference — Employee Management Page</h2>
+      <p>16:9 Desktop</p>
+    </div>
+
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar light-sidebar">
+        <div class="logo-section">
+          <img src="images/Employees logo.webp" alt="TalentSync Logo" />
+          <h2>TalentSync</h2>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="dashboard.html">
+            <i class="bi bi-grid"></i>
+            Dashboard
+          </a>
+
+          <a href="employees.html" class="active">
+            <i class="bi bi-people"></i>
+            Employees
+            <span class="active-dot"></span>
+          </a>
+
+          <a href="#">
+            <i class="bi bi-calendar-check"></i>
+            Attendance
+          </a>
+
+          <a href="#">
+            <i class="bi bi-currency-dollar"></i>
+            Payroll
+          </a>
+
+          <a href="#">
+            <i class="bi bi-calendar"></i>
+            Leave Requests
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <a href="#">
+            <i class="bi bi-gear"></i>
+            Settings
+          </a>
+        </div>
+
+        <div class="sidebar-footer profile-footer">
+          <img src="https://i.pravatar.cc/80?img=12" alt="Admin" />
+          <strong>Admin User</strong>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <header class="dashboard-header">
+          <div class="dashboard-heading">
+            <h1>Employee Management</h1>
+            <p>Manage your company workforce and roles</p>
+          </div>
+
+          <div class="header-right">
+            <button class="primary-btn" type="button">
+              <i class="bi bi-plus-lg"></i>
+              Add Employee
+            </button>
+
+            <div class="notification">
+              <i class="bi bi-bell"></i>
+            </div>
+
+            <div class="admin-profile">
+              <img src="https://i.pravatar.cc/80?img=12" alt="Admin" />
+            </div>
+          </div>
+        </header>
+
+        <!-- Filters -->
+        <section class="employee-toolbar">
+          <div class="toolbar-left">
+            <div class="search-box">
+              <i class="bi bi-search"></i>
+              <input type="search" placeholder="Search employees..." />
+            </div>
+
+            <select aria-label="Designation">
+              <option>All Designations</option>
+              <option>Frontend Developer</option>
+              <option>UI Designer</option>
+              <option>QA Engineer</option>
+              <option>Backend Developer</option>
+              <option>Product Manager</option>
+              <option>DevOps Engineer</option>
+            </select>
+
+            <select aria-label="Status">
+              <option>All Status</option>
+              <option>Active</option>
+              <option>On Leave</option>
+              <option>Inactive</option>
+            </select>
+          </div>
+
+          <div class="toolbar-right">
+            <button class="action-btn" type="button">
+              <i class="bi bi-download"></i>
+              Export CSV
+            </button>
+
+            <button class="action-btn" type="button">
+              <i class="bi bi-funnel"></i>
+              Filter
+            </button>
+          </div>
+        </section>
+
+        <!-- Employee Table -->
+        <section class="employee-section">
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Employee ID</th>
+                  <th>Employee Name</th>
+                  <th>Email</th>
+                  <th>Designation</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>EMP-101</td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=47" alt="" />
+                      <span>Priya Sharma</span>
+                    </div>
+                  </td>
+
+                  <td>priya.sharma@company.com</td>
+                  <td>Frontend Developer</td>
+
+                  <td><span class="badge completed">Active</span></td>
+                </tr>
+
+                <tr>
+                  <td>EMP-102</td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=12" alt="" />
+                      <span>Arjun Mehta</span>
+                    </div>
+                  </td>
+
+                  <td>arjun.mehta@company.com</td>
+                  <td>UI Designer</td>
+
+                  <td><span class="badge completed">Active</span></td>
+                </tr>
+
+                <tr>
+                  <td>EMP-103</td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=44" alt="" />
+                      <span>Sneha Patel</span>
+                    </div>
+                  </td>
+
+                  <td>sneha.patel@company.com</td>
+                  <td>QA Engineer</td>
+
+                  <td><span class="badge medium">On Leave</span></td>
+                </tr>
+
+                <tr>
+                  <td>EMP-104</td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=11" alt="" />
+                      <span>Rohan Verma</span>
+                    </div>
+                  </td>
+
+                  <td>rohan.verma@company.com</td>
+                  <td>Backend Developer</td>
+
+                  <td><span class="badge completed">Active</span></td>
+                </tr>
+
+                <tr>
+                  <td>EMP-105</td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=49" alt="" />
+                      <span>Ananya Iyer</span>
+                    </div>
+                  </td>
+
+                  <td>ananya.iyer@company.com</td>
+                  <td>Product Manager</td>
+
+                  <td><span class="badge inactive">Inactive</span></td>
+                </tr>
+
+                <tr>
+                  <td>EMP-106</td>
+
+                  <td>
+                    <div class="employee">
+                      <img src="https://i.pravatar.cc/80?img=13" alt="" />
+                      <span>Kabir Nair</span>
+                    </div>
+                  </td>
+
+                  <td>kabir.nair@company.com</td>
+                  <td>DevOps Engineer</td>
+
+                  <td><span class="badge completed">Active</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pagination -->
+          <div class="pagination-section">
+            <p>Showing 1 to 6 of 48 employees</p>
+
+            <div class="pagination">
+              <button type="button" disabled>
+                <i class="bi bi-chevron-left"></i> Previous
+              </button>
+
+              <button type="button" class="current-page">1</button>
+              <button type="button">2</button>
+              <button type="button">3</button>
+
+              <span>...</span>
+
+              <button type="button">8</button>
+
+              <button type="button">
+                Next <i class="bi bi-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
